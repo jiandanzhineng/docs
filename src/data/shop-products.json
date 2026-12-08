@@ -18,6 +18,12 @@
     "image": "https://shop.undersilicon.cn/uploads/products/1789872687776-943cfcb7.png"
   },
   {
+    "slug": "heart-rate-trainer",
+    "nameZh": "运动心率电击提醒套装",
+    "nameEn": "Heart Rate Workout Coach Kit",
+    "image": "https://shop.undersilicon.cn/uploads/products/1796692944967-f2b1915e.jpg"
+  },
+  {
     "slug": "sample-software",
     "nameZh": "补价商品",
     "nameEn": "Price Adjustment Product",
@@ -112,5 +118,11 @@
     "nameZh": "PJ01 往复电机控制器",
     "nameEn": "PJ01 Reciprocating Motor Controller",
     "image": "https://shop.undersilicon.cn/uploads/products/1795170972290-b1918a5b.jpg"
+  },
+  {
+    "slug": "heart-rate-strap",
+    "nameZh": "蓝牙心率带（胸带）",
+    "nameEn": "Bluetooth Heart Rate Strap (Chest)",
+    "image": "https://shop.undersilicon.cn/uploads/products/1796692943673-f7512fca.jpg"
   }
 ]
