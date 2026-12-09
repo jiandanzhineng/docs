@@ -38,6 +38,7 @@ QQ群：970326066（验证信息：硅基之下）| 微信群：联系右下角�
 
 ## 设备介绍&购买
 
+- [EchoSync 录音笔使用教程](/docs/device/echosync)
 - [寸止综合设备（第二代）](/docs/device/cunzhi01)
 - [往复式电机强度控制终端](/docs/device/reciprocating-motor)
 - [简单智能电机（跳蛋）控制终端](/docs/device/motor-controller)
