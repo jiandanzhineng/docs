@@ -17,6 +17,9 @@
 - 刷新 ESA 缓存：`node tool/purge-cdn-cache.js`（看剩余配额加 `--quota`），约 1 分钟生效。
 - ESA 站点是整个 `undersilicon.cn` 区域，**只用目录刷新**把作用域限定在 docs 域名下；`hostname` 刷新当前套餐配额为 0 用不了，`purgeall` 会连 `shop.undersilicon.cn` 一起清，别用。
 - 凭据取 `ALIYUN_ACCESS_KEY_ID/SECRET`，没设就回退读 `E:\smart\.env` 里的 `OSS_*`。
+- `docs.undersilicon.com` 走 Cloudflare（橙云 CNAME 到 `jiandanzhineng.github.io`），响应头实测 `CF-RAY …-LAX`、`x-github-edge-region: westus3`，国内访问慢；`.cn` 走阿里云 ESA 快。2026-12-09 在本机国内线实测：`.com` 首页 TTFB 0.9～10.3s、一次 25s 超时，`.cn` 0.10～0.23s（curl 分阶段计时）。
+- 同日给 Cloudflare zone `undersilicon.com`（id `2f2855bc9a0aca4d376594b6233c2231`）的 `http_request_dynamic_redirect` 规则集（id `e3a87cf6aa6a46f98bc2365a1922f391`）加了规则（已 curl 验证生效）：来源 IP 判定为 `CN` 且主机名 `docs.undersilicon.com` 时返回 301 到 `https://docs.undersilicon.cn` 同路径并保留查询串，其他请求不匹配。首跳仍要先与 Cloudflare 完成 TLS 握手（实测 2～9s），之后全部走 `.cn`。
+- 维护该规则集：该阶段只能有 1 个 zone 规则集（POST 新建会报 20217），追加规则用 `POST /zones/{id}/rulesets/{rsid}/rules`；`PUT` 是整套覆盖，漏写已有规则会把它删掉。凭据用 `E:\smart\.env` 的 `CLOUDFLARE_API_TOKEN`。Cloudflare API 偶发 SSL 失败，重试即可。
 
 ## 翻译工具链
 
