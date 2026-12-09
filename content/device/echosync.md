@@ -17,9 +17,31 @@ EchoSync 专为 **24 小时随身录音与自动归档** 设计：外出时使�
 
 ### 第二步：手机蓝牙连接
 
-1. 打开手机蓝牙并允许蓝牙权限。
-2. 打开「硅基之下」App（或微信商城小程序），进入 **我的 → 录音笔配网**。
-3. 扫描并点击你的 **EchoSync** 进入配置页。
+先打开手机蓝牙并允许蓝牙权限，再任选以下一种方式连接。两种方式的配置功能完全一致。
+
+#### 方式一：微信小程序连接 {#微信小程序}
+
+无需安装 App，微信扫码即可配置：
+
+1. 用微信扫一扫下方小程序码，直接打开「EchoSync 录音笔配网」扫描页；也可以在小程序里点 **我的 → 录音笔配网**。
+2. 点 **开始扫描**，在列表里点你的 **EchoSync**，进入 **设备参数配置** 页。
+
+<img
+  src={require("./img/echosync/04-miniapp-qr.jpg").default}
+  alt="EchoSync 微信小程序码（微信扫码直达扫描页）"
+  width="320"
+/>
+
+<img
+  src={require("./img/echosync/05-miniapp-config.webp").default}
+  alt="小程序里的设备参数配置页"
+  width="360"
+/>
+
+#### 方式二：App 连接 {#app连接}
+
+1. 下载并打开[「硅基之下」App](/docs/player/new-phone-client)（安卓 / iOS / 鸿蒙 / PC 版下载见该页），进入 **我的 → 录音笔配网**。
+2. 扫描并点击你的 **EchoSync** 进入配置页。
 
 ![手机 App 的 EchoSync 扫描列表](./img/echosync/01-scan.webp)
 
@@ -66,7 +88,7 @@ EchoSync 专为 **24 小时随身录音与自动归档** 设计：外出时使�
 
 ## 4. 固件更新
 
-更新前请让设备**保持插着 USB 电源**，手机靠近设备并将「硅基之下」App（Android）保持在前台。
+更新前请让设备**保持插着 USB 电源**，手机靠近设备并将[「硅基之下」App（Android）](/docs/player/new-phone-client#安卓客户端)保持在前台。
 
 1. 蓝牙连接后，进入 **EchoSync 固件升级**，点击 **检查 EchoSync 更新**。
 
