@@ -33,6 +33,7 @@
 - 中文页之间的链接一律写 `/docs/...` 绝对路径（按 slug 解析，换目录不会断）。非中文副本保留相对路径。
 - 客户端下载合并为一页：`content/start/客户端下载.md`（原 `start/client/` 分类已撤掉），slug `/player/new-phone-client`（沿用原安卓页网址）。页内分 安卓/iOS/鸿蒙/PC 四节，锚点 `#安卓客户端` `#ios` `#鸿蒙客户端` `#pc`；PC 段含使用指南、无热点 mDNS 备用方式（锚点 `#无电脑热点情况使用方式`）。原 `/player/ios-client`、`/player/harmonyos-client`、`/pc-client` 三个网址已废弃（2026-11 用户确认这些页没做推广，可变）。i18n 各 locale 同步合并为同路径 `start/客户端下载.md`，配图在 `start/img/`。
 - 气压突变寸止教程：`content/player/寸止/气压突变寸止玩法说明.md`，路由 `/docs/player/surge-edging`；参数与流程核对来源 `E:\smart\project\control-panel\play-registry\games\surge-edging\index.html` 和 `game.js`（版本 1.1.2）。
+- 远程控制教程：`content/start/远程控制.md`，slug `/start/remote-control`，配图 `start/img/remote/`（2026-12-10 用双隔离 PC + 安卓真机、虚拟设备实拍）；含「远程玩游戏」节，PC 主控端在被控端运行分离式游戏依赖 control-panel PR #20（已合入 develop，待发版）。
 - 喝水玩法源 `content/player/喝水液体收集解锁玩法.md`，slug 仍是 `/player/drink-pee-unlock`。
 - 喝水教程购买入口：套装 `force-drink`、电子秤 `electronic-scale`、寸止主机 `cunzhi01-host`、自动锁 `zidongsuo-auto-lock`。
 - 喝水英文页：`i18n/en/.../player/喝水液体收集解锁玩法.md`，流程图 `img/drink-pee-unlock-flow.svg`，买链 `https://shop.undersilicon.cn/en/products/force-drink`。
