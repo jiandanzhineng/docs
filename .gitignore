@@ -28,3 +28,4 @@ reference
 
 .dev-server.log
 /tmp
+.claude/launch.json
