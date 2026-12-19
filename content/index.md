@@ -35,6 +35,7 @@ QQ群：970326066（验证信息：硅基之下）| 微信群：联系右下角�
 - [喝水/液体收集解锁玩法](/docs/player/drink-pee-unlock)
 - [俯卧撑（大概）检测训练游戏](/docs/player/pushup-game)
 - [扇贝背单词电击](/docs/player/shanbay-shock)
+- [遥控车玩法](/docs/player/rc-car)
 
 ## 设备介绍&购买
 
