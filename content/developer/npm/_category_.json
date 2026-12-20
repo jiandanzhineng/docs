@@ -1,0 +1,10 @@
+{
+  "label": "npm 工具",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "/developer/npm",
+    "title": "npm 工具",
+    "description": "按你想做的事选一个就好：用命令行查设备，在 DeepSeek Harness 里操作客户端，或让 AI 帮你开发新游戏。"
+  }
+}

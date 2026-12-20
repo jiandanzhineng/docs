@@ -9,7 +9,17 @@ slug: /developer
 - [本地调试游戏：电脑打开文件夹，手机扫码试玩](本地调试游戏.md)
 - [开源代码与最佳实践](开源代码&最佳实践.md)
 
----
+## [npm 工具](/docs/developer/npm)
+
+按用途选一个即可，不需要把三个包都装上。
+
+| 我想做什么 | 选哪个包 |
+| --- | --- |
+| 在终端查设备、查游戏，或写自动化脚本 | [undersilicon-cli](npm/undersilicon-cli.md) |
+| 在 DeepSeek Harness 里用聊天操作客户端 | [dsh-plugin-undersilicon](npm/dsh-plugin-undersilicon.md) |
+| 用 Codex 或 Claude Code 开发、调试和打包新游戏 | [undersilicon-game-dev-skill](npm/undersilicon-game-dev-skill.md) |
+
+## 详细手册与其他工具
 
 - [命令行工具（CLI）](命令行工具.md)
 - [DeepSeek Harness 插件（AI 控制）](DeepSeek-Harness插件.md)
