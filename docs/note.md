@@ -36,7 +36,7 @@
 - 远程控制教程：`content/start/远程控制.md`，slug `/start/remote-control`，配图 `start/img/remote/`（2026-12-10 用双隔离 PC + 安卓真机、虚拟设备实拍）；含「远程玩游戏」节，PC 主控端在被控端运行分离式游戏依赖 control-panel PR #20（已合入 develop，待发版）。
 - 背单词与背课文教程：`content/player/其他玩法/背单词与背课文.md`，slug `/player/vocab-recite`，配图 `player/img/vocab-recite/`（2026-12-10 安卓模拟器 + 本地内存账号 API + Mock 设备实拍；模拟器无麦克风输入，背诵的遮字/提示/通关画面用 CDP 调游戏内部方法推进后截取）。参数核对来源 control_panel_mobile `assets/games/vocab-game`（1.2.0）与 `reading-game`（1.1.8）。
 - 遥控车教程：`content/player/其他玩法/遥控车玩法.md`，slug `/player/rc-car`，配图 `player/img/rc-car/`（2026-12-19 安卓模拟器实拍，游戏 1.0.6；手机仓本地分支 `tmp/rc-car-docshots`（提交 ef8c50d，未推送、勿合并）临时加了 debug 版虚拟 DAN01 + CUNZHI01，用 run-as 写 `app_flutter/rc_sim_mode` 切换静止/前进/左右转/立起来）。规则与参数核对来源 `E:\smart\project\undersilicon-games\games\rc-car`（index.html 内联 manifest、game-core.js）。
-- 喝水玩法源 `content/player/喝水液体收集解锁玩法.md`，slug 仍是 `/player/drink-pee-unlock`。
+- 喝水玩法教程：`content/player/其他玩法/喝水液体收集解锁玩法.md`，slug 仍是 `/player/drink-pee-unlock`，手机截图 `player/img/drink-pee-unlock/drink-*.jpg`（2026-12-21 安卓模拟器实拍，游戏 2.3.8；手机仓 worktree `worktrees/control_panel_mobile-drink-docshots` 本地分支 `tmp/drink-docshots` 未提交的临时代码：Mock 秤读 `app_flutter/scale_sim`「起始克数 每秒变化」驱动重量）。QTZ 踮脚设备已停用，文档不介绍，只提示配置页别勾。
 - 喝水教程购买入口：套装 `force-drink`、电子秤 `electronic-scale`、寸止主机 `cunzhi01-host`、自动锁 `zidongsuo-auto-lock`。
 - 喝水英文页：`i18n/en/.../player/喝水液体收集解锁玩法.md`，流程图 `img/drink-pee-unlock-flow.svg`，买链 `https://shop.undersilicon.cn/en/products/force-drink`。
 - 英文流程图文件名：`kegel-training-flow-en.svg`、`pushup-game-flow-en.svg`、`tiptoe-punish-flow.svg`、`cunzhi3phase-en.svg`；接口图、左右震动型、穿戴裤、踮脚海报、扇贝海报已换英文，只改 `i18n/en` 副本。配网和刷机截图仍是中文客户端界面，AI 重绘会改按钮，先不替换。
